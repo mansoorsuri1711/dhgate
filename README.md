@@ -34,10 +34,8 @@ Copy `.env.example` to `.env.local` and set:
 | `/category/blog` | Blog index |
 | `/how-long-does-dhgate-take` | Article |
 | `/dhgate-tracking-statuses-explained` | Article |
-| `/fake-dhgate-tracking-scam` | Article |
 | `/dhgate-delivered-but-not-received` | Article |
 | `/dhgate-tracking-shows-no-updates-yet` | Article |
 | `/how-to-track-your-dhgate-order-in-2026` | Article |
-| `/how-to-track-your-dhgate-shipment-guide` | Article |
 | `/dhgate-shipping-methods-guide` | Article |
 | `/about-us` `/contact-us` `/privacy-policy` `/disclaimer` | Policy pages |

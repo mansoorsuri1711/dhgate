@@ -53,7 +53,12 @@ const nextConfig = {
       },
       {
         source: "/how-to-track-your-aliexpress-order-with-aliexpresstracking-2025-guide",
-        destination: "/how-to-track-your-dhgate-shipment-guide",
+        destination: "/how-to-track-your-dhgate-order-in-2026",
+        permanent: true,
+      },
+      {
+        source: "/how-to-track-your-dhgate-shipment-guide",
+        destination: "/how-to-track-your-dhgate-order-in-2026",
         permanent: true,
       },
       {
@@ -74,7 +79,12 @@ const nextConfig = {
       },
       {
         source: "/fake-jcex-tracking-scam",
-        destination: "/fake-dhgate-tracking-scam",
+        destination: "/category/blog",
+        permanent: true,
+      },
+      {
+        source: "/fake-dhgate-tracking-scam",
+        destination: "/category/blog",
         permanent: true,
       },
       {
@@ -99,7 +109,7 @@ const nextConfig = {
       },
       {
         source: "/how-to-track-your-jcex-shipment-guide",
-        destination: "/how-to-track-your-dhgate-shipment-guide",
+        destination: "/how-to-track-your-dhgate-order-in-2026",
         permanent: true,
       },
       {

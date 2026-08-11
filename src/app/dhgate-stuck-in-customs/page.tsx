@@ -1,7 +1,7 @@
 import ArticlePage, { articleMetadata } from "@/components/ArticlePage";
 import { ARTICLES } from "@/lib/siteConfig";
 
-const article = ARTICLES.find((a) => a.slug === "fake-dhgate-tracking-scam")!;
+const article = ARTICLES.find((a) => a.slug === "dhgate-stuck-in-customs")!;
 
 export const metadata = articleMetadata(article);
 

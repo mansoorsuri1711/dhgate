@@ -38,6 +38,42 @@ export const IMAGES = {
 
 export const ARTICLES = [
   {
+    slug: "dhgate-stuck-in-customs",
+    title: "DHgate Package Stuck in Customs? What It Means & What To Do",
+    metaTitle: "DHgate Stuck in Customs? Hold, Seizure & What To Do (2026)",
+    description:
+      "DHgate package stuck in customs? Learn what customs holds mean, how long to wait, duty notices vs phishing, and when to contact the seller or dispute.",
+    date: "2026-08-11",
+    image: "/images/blog-dhgate-stuck-in-customs.webp",
+  },
+  {
+    slug: "where-to-find-dhgate-tracking-number",
+    title: "Where to Find Your DHgate Tracking Number (My Orders Guide)",
+    metaTitle: "Where to Find DHgate Tracking Number in My Orders (2026)",
+    description:
+      "Where is your DHgate tracking number? Find it in My Orders on web and app, fix missing numbers after shipped, and track it in one place.",
+    date: "2026-08-10",
+    image: "/images/blog-where-to-find-dhgate-tracking-number.webp",
+  },
+  {
+    slug: "dhgate-dispute-when-tracking-stuck",
+    title: "DHgate Tracking Stuck? When to Open a Dispute & Get a Refund",
+    metaTitle: "DHgate Tracking Stuck? When to Open a Dispute (2026)",
+    description:
+      "DHgate tracking stuck or not updating? Learn when to wait, when to open a dispute, what evidence to attach, and how to protect buyer refunds.",
+    date: "2026-08-09",
+    image: "/images/blog-dhgate-dispute-when-tracking-stuck.webp",
+  },
+  {
+    slug: "dhgate-yanwen-yunexpress-tracking",
+    title: "DHgate Yanwen & YunExpress Tracking: What Buyers Should Know",
+    metaTitle: "DHgate Yanwen & YunExpress Tracking Explained (2026)",
+    description:
+      "DHgate order shows Yanwen or YunExpress? Learn how partner-carrier tracking works, why updates go quiet, and how to follow last-mile handoffs.",
+    date: "2026-08-08",
+    image: "/images/blog-dhgate-yanwen-yunexpress-tracking.webp",
+  },
+  {
     slug: "how-long-does-dhgate-take",
     title: "How Long Does DHgate Take to Deliver? Times by Country & Service",
     metaTitle: "How Long Does DHgate Take? Delivery Times by Country (2026)",
@@ -54,15 +90,6 @@ export const ARTICLES = [
       "Decode DHgate tracking statuses: customs, arrived at destination, out for delivery, exceptions, and what to do at each stage of your shipment.",
     date: "2026-07-26",
     image: "/images/blog-dhgate-tracking-statuses-explained.webp",
-  },
-  {
-    slug: "fake-dhgate-tracking-scam",
-    title: "Fake DHgate Tracking & Scam Warning Signs: How to Spot Bad Numbers",
-    metaTitle: "Fake DHgate Tracking Scam? Warning Signs & How to Verify",
-    description:
-      "Is DHgate tracking a scam? Learn warning signs of fake or reused tracking numbers, phishing customs fees, and how to verify your shipment safely.",
-    date: "2026-07-26",
-    image: "/images/blog-fake-dhgate-tracking-scam.webp",
   },
   {
     slug: "dhgate-delivered-but-not-received",
@@ -92,15 +119,6 @@ export const ARTICLES = [
     image: "/images/blog-how-to-track-your-dhgate-order-in-2026.webp",
   },
   {
-    slug: "how-to-track-your-dhgate-shipment-guide",
-    title: "How to Track Your DHgate Package with DHgateTracking.org",
-    metaTitle: "How to Track Your DHgate Package? A Step-by-Step Guide",
-    description:
-      "Learn how to track DHgate packages using your tracking number, fix common tracking issues, and understand realistic delivery times.",
-    date: "2025-12-15",
-    image: "/images/blog-how-to-track-your-dhgate-shipment-guide.webp",
-  },
-  {
     slug: "dhgate-shipping-methods-guide",
     title: "DHgate Shipping Methods Guide | Express, Economy & International Options",
     metaTitle: "DHgate Shipping Methods Guide | A Detailed Comparison",
@@ -112,6 +130,14 @@ export const ARTICLES = [
 ] as const;
 
 export const HOME_FAQS = [
+  {
+    q: "Where do I find my DHgate tracking number?",
+    a: "Log in to DHgate, open My Orders, select the shipped order, then copy the number under Logistics / Tracking. Paste it into our tracker for multi-carrier updates. See the full My Orders guide if the number is missing after “shipped.”",
+  },
+  {
+    q: "What should I do if my DHgate package is stuck in customs?",
+    a: "Confirm the latest scan, check email for legitimate duty or document requests, and ask the seller for an invoice if needed. Customs queues can take days to weeks. Open a dispute before buyer protection expires if the parcel is seized or never clears.",
+  },
   {
     q: "How long does DHgate take to deliver to the United States?",
     a: "Economy routes often take 30–60 days, standard international services typically deliver in 15–30 days, and express courier options can complete delivery in about 3–10 days depending on origin and customs. See our full country and service delivery-time guide for more destinations.",
