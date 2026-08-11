@@ -17,7 +17,7 @@ export default function HomeHero() {
           width={96}
           height={96}
           priority
-          className="mb-6 rounded-2xl shadow-lift ring-2 ring-brand/40"
+          className="mb-6 rounded-2xl shadow-lift"
         />
 
         <h1 className="font-display text-4xl font-extrabold tracking-tight text-white drop-shadow-sm sm:text-5xl md:text-6xl">
