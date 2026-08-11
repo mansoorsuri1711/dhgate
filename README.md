@@ -31,11 +31,11 @@ Copy `.env.example` to `.env.local` and set:
 | Path | Page |
 |------|------|
 | `/` | Home + tracker |
-| `/category/blog` | Blog index |
-| `/how-long-does-dhgate-take` | Article |
-| `/dhgate-tracking-statuses-explained` | Article |
-| `/dhgate-delivered-but-not-received` | Article |
-| `/dhgate-tracking-shows-no-updates-yet` | Article |
-| `/how-to-track-your-dhgate-order-in-2026` | Article |
-| `/dhgate-shipping-methods-guide` | Article |
+| `/blog` | Blog index |
+| `/blog/how-long-does-dhgate-take` | Article |
+| `/blog/dhgate-tracking-statuses-explained` | Article |
+| `/blog/dhgate-delivered-but-not-received` | Article |
+| `/blog/dhgate-tracking-shows-no-updates-yet` | Article |
+| `/blog/how-to-track-your-dhgate-order-in-2026` | Article |
+| `/blog/dhgate-shipping-methods-guide` | Article |
 | `/about-us` `/contact-us` `/privacy-policy` `/disclaimer` | Policy pages |

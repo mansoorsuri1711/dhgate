@@ -6,12 +6,12 @@ import { PageBannerPattern } from "@/components/BoxPattern";
 import MarkdownContent from "@/components/MarkdownContent";
 import { FadeIn } from "@/components/motion/Motion";
 import { getMarkdown, stripLeadingH1 } from "@/lib/content";
-import { ARTICLES, BRAND, SITE_ORIGIN } from "@/lib/siteConfig";
+import { ARTICLES, BRAND, ROUTES, SITE_ORIGIN, articlePath } from "@/lib/siteConfig";
 
 type ArticleMeta = (typeof ARTICLES)[number];
 
 export function articleMetadata(article: ArticleMeta): Metadata {
-  const url = `${SITE_ORIGIN}/${article.slug}`;
+  const url = `${SITE_ORIGIN}${articlePath(article.slug)}`;
   const metaTitle = article.metaTitle;
   return {
     title: { absolute: metaTitle },
@@ -58,7 +58,7 @@ export default function ArticlePage({
 }) {
   const raw = getMarkdown(contentSlug || article.slug);
   const content = stripLeadingH1(raw);
-  const url = `${SITE_ORIGIN}/${article.slug}`;
+  const url = `${SITE_ORIGIN}${articlePath(article.slug)}`;
   const related = ARTICLES.filter((a) => a.slug !== article.slug).slice(0, 3);
 
   const schema = {
@@ -83,7 +83,7 @@ export default function ArticlePage({
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: SITE_ORIGIN },
-      { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_ORIGIN}/category/blog` },
+      { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_ORIGIN}${ROUTES.blog}` },
       { "@type": "ListItem", position: 3, name: article.title, item: url },
     ],
   };
@@ -106,7 +106,7 @@ export default function ArticlePage({
                 </li>
                 <li aria-hidden>/</li>
                 <li>
-                  <Link href="/category/blog" className="hover:text-white">
+                  <Link href={ROUTES.blog} className="hover:text-white">
                     Blog
                   </Link>
                 </li>
@@ -161,7 +161,7 @@ export default function ArticlePage({
                 {related.map((a, i) => (
                   <FadeIn key={a.slug} delay={0.05 * i}>
                     <Link
-                      href={`/${a.slug}`}
+                      href={articlePath(a.slug)}
                       className="group block overflow-hidden rounded-2xl border border-slate-200 bg-paper transition hover:border-navy-200 hover:shadow-soft"
                     >
                       <GuideCardThumb src={a.image} alt={a.title} />

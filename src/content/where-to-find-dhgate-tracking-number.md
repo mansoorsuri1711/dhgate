@@ -57,7 +57,7 @@ Formats vary by carrier. Common patterns include:
 | Long numeric (often starting with **9**) | USPS last-mile after handoff |
 | Express air waybills | DHL / FedEx / UPS style codes |
 
-You don’t need to guess the carrier perfectly — universal trackers detect many formats automatically. Related: [Yanwen & YunExpress on DHgate](/dhgate-yanwen-yunexpress-tracking).
+You don’t need to guess the carrier perfectly — universal trackers detect many formats automatically. Related: [Yanwen & YunExpress on DHgate](/blog/dhgate-yanwen-yunexpress-tracking).
 
 ## Tracking Number Missing After “Shipped”?
 
@@ -77,7 +77,7 @@ This is extremely common on Reddit threads about DHgate.
 3. If still blank near the end of processing promises, escalate in chat  
 4. If buyer protection is ending with no valid tracking, prepare a dispute  
 
-Also read: [tracking shows no updates yet](/dhgate-tracking-shows-no-updates-yet).
+Also read: [tracking shows no updates yet](/blog/dhgate-tracking-shows-no-updates-yet).
 
 ## How to Track Once You Have the Number
 
@@ -87,7 +87,7 @@ Also read: [tracking shows no updates yet](/dhgate-tracking-shows-no-updates-yet
 4. Optionally **Choose Carrier** if you know it (Yanwen, YunExpress, USPS, etc.)  
 5. Watch for destination-country and out-for-delivery events  
 
-For the full walkthrough, see [how to track your DHgate order in 2026](/how-to-track-your-dhgate-order-in-2026).
+For the full walkthrough, see [how to track your DHgate order in 2026](/blog/how-to-track-your-dhgate-order-in-2026).
 
 ## FAQs
 

@@ -20,7 +20,7 @@ So “DHgate tracking” usually means **marketplace order + partner carrier sca
 
 ## How to Track Yanwen or YunExpress from a DHgate Order
 
-1. Copy the tracking number from **My Orders** ([where to find it](/where-to-find-dhgate-tracking-number))  
+1. Copy the tracking number from **My Orders** ([where to find it](/blog/where-to-find-dhgate-tracking-number))  
 2. Open [DHgateTracking.org](/)  
 3. Paste the number and track  
 4. Optionally tap **Choose Carrier** → select **Yanwen** or **Yun Express**  
@@ -54,7 +54,7 @@ Gaps of several days here are common while parcels consolidate.
 
 After customs, a **second tracking number** sometimes appears for USPS or another last-mile network — track that too.
 
-Status meanings: [DHgate tracking statuses explained](/dhgate-tracking-statuses-explained).
+Status meanings: [DHgate tracking statuses explained](/blog/dhgate-tracking-statuses-explained).
 
 ## Why Yanwen / YunExpress Tracking “Doesn’t Update”
 
@@ -66,7 +66,7 @@ Buyers on Reddit frequently report Yanwen/YunExpress numbers that freeze. Typica
 4. **Number activated late** — seller posted the code before the first scan  
 5. **Wrong or recycled number** — rarer, but dispute-worthy  
 
-If updates stall, read [no updates yet](/dhgate-tracking-shows-no-updates-yet). If the freeze is at customs, see [stuck in customs](/dhgate-stuck-in-customs).
+If updates stall, read [no updates yet](/blog/dhgate-tracking-shows-no-updates-yet). If the freeze is at customs, see [stuck in customs](/blog/dhgate-stuck-in-customs).
 
 ## Yanwen vs YunExpress vs Express Couriers
 
@@ -76,7 +76,7 @@ If updates stall, read [no updates yet](/dhgate-tracking-shows-no-updates-yet). 
 | YunExpress (method-dependent) | Moderate–good | Standard to faster lanes | Many DHgate mid-tier shipments |
 | DHL / FedEx / UPS | High | Fastest | Urgent / higher value |
 
-Choosing a cheaper method at checkout usually means **thinner tracking**, not a broken tracker. Compare options in our [shipping methods guide](/dhgate-shipping-methods-guide).
+Choosing a cheaper method at checkout usually means **thinner tracking**, not a broken tracker. Compare options in our [shipping methods guide](/blog/dhgate-shipping-methods-guide).
 
 ## Tips for Cleaner Partner-Carrier Tracking
 
@@ -84,7 +84,7 @@ Choosing a cheaper method at checkout usually means **thinner tracking**, not a 
 - When a last-mile number is issued, track both codes  
 - Don’t panic during airport gaps if the delivery estimate is still ahead  
 - Message the seller if there is **zero acceptance scan** after a week  
-- Open a dispute before buyer protection ends if the parcel never reaches your country — [dispute guide](/dhgate-dispute-when-tracking-stuck)
+- Open a dispute before buyer protection ends if the parcel never reaches your country — [dispute guide](/blog/dhgate-dispute-when-tracking-stuck)
 
 ## FAQs
 

@@ -140,9 +140,9 @@ Treat the shipment as missing and push for a refund or reshipment if:
 
 If your status is stuck earlier in the journey, these guides may help more:
 
-- [DHgate tracking shows no updates yet](/dhgate-tracking-shows-no-updates-yet)
-- [DHgate tracking shows no updates yet](/dhgate-tracking-shows-no-updates-yet)
-- [How to track your DHgate shipment](/how-to-track-your-dhgate-order-in-2026)
+- [DHgate tracking shows no updates yet](/blog/dhgate-tracking-shows-no-updates-yet)
+- [DHgate tracking shows no updates yet](/blog/dhgate-tracking-shows-no-updates-yet)
+- [How to track your DHgate shipment](/blog/how-to-track-your-dhgate-order-in-2026)
 
 ## FAQs
 

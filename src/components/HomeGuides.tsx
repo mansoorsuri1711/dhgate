@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { FadeIn, Stagger, StaggerItem } from "@/components/motion/Motion";
-import { ARTICLES } from "@/lib/siteConfig";
+import { ARTICLES, articlePath } from "@/lib/siteConfig";
 
 export default function HomeGuides() {
   return (
@@ -25,7 +25,7 @@ export default function HomeGuides() {
                 transition={{ type: "spring", stiffness: 320, damping: 24 }}
               >
                 <Link
-                  href={`/${a.slug}`}
+                  href={articlePath(a.slug)}
                   className="group block overflow-hidden rounded-2xl border border-slate-200 bg-paper shadow-sm transition hover:border-navy-200 hover:shadow-soft"
                 >
                   <div className="relative aspect-[16/10] overflow-hidden bg-navy-100">

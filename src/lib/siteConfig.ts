@@ -19,11 +19,16 @@ export const OFFICIAL_URL = "https://www.dhgate.com";
 export const ROUTES = {
   home: "/",
   about: "/about-us",
-  blog: "/category/blog",
+  blog: "/blog",
   contact: "/contact-us",
   privacy: "/privacy-policy",
   disclaimer: "/disclaimer",
 } as const;
+
+/** Canonical article URL path, e.g. /blog/dhgate-stuck-in-customs */
+export function articlePath(slug: string): string {
+  return `/blog/${slug}`;
+}
 
 export const IMAGES = {
   logo: "/images/dhgate-tracking-logo.webp",

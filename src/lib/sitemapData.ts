@@ -1,4 +1,4 @@
-import { ARTICLES, BRAND, IMAGES, ROUTES, SITE_ORIGIN } from "./siteConfig";
+import { ARTICLES, BRAND, IMAGES, ROUTES, SITE_ORIGIN, articlePath } from "./siteConfig";
 
 export type SitemapPage = {
   path: string;
@@ -20,7 +20,7 @@ export const SITEMAP_PAGES: SitemapPage[] = [
   { path: ROUTES.home, lastmod: TODAY, changefreq: "daily", priority: 1.0 },
   { path: ROUTES.blog, lastmod: TODAY, changefreq: "weekly", priority: 0.85 },
   ...ARTICLES.map((a) => ({
-    path: `/${a.slug}`,
+    path: articlePath(a.slug),
     lastmod: a.date,
     changefreq: "monthly" as const,
     priority: 0.8,
@@ -58,7 +58,7 @@ export const SITEMAP_IMAGES: SitemapImage[] = [
   },
   ...ARTICLES.map((a) => ({
     path: a.image,
-    pagePath: `/${a.slug}`,
+    pagePath: articlePath(a.slug),
     title: a.title,
     caption: a.description,
   })),

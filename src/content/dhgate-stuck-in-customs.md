@@ -26,7 +26,7 @@ Most DHgate parcels ship from China (or regional warehouses) and cross an intern
 
 Tracking language varies by carrier. “Arrived in USA/UK/EU” does **not** always mean customs has finished.
 
-Related status glossary: [DHgate tracking statuses explained](/dhgate-tracking-statuses-explained).
+Related status glossary: [DHgate tracking statuses explained](/blog/dhgate-tracking-statuses-explained).
 
 ## How Long Can DHgate Customs Take?
 
@@ -77,7 +77,7 @@ If the parcel is seized, returned, or silent far beyond the estimated delivery d
 2. Open a DHgate dispute for **product not received** (or the closest reason)
 3. Attach evidence that customs has not released — or has seized — the goods
 
-More on timing: [open a dispute when tracking is stuck](/dhgate-dispute-when-tracking-stuck).
+More on timing: [open a dispute when tracking is stuck](/blog/dhgate-dispute-when-tracking-stuck).
 
 ## Customs Hold vs Seized vs Returned
 
@@ -117,7 +117,7 @@ Only if action is required from you (documents or payment). Otherwise you wait f
 
 ### What if tracking never leaves customs?
 
-If buyer protection is nearly over, open a dispute with screenshots. Also see [no updates yet](/dhgate-tracking-shows-no-updates-yet) and [delivered but not received](/dhgate-delivered-but-not-received) if the status later jumps.
+If buyer protection is nearly over, open a dispute with screenshots. Also see [no updates yet](/blog/dhgate-tracking-shows-no-updates-yet) and [delivered but not received](/blog/dhgate-delivered-but-not-received) if the status later jumps.
 
 ## Conclusion
 

@@ -26,95 +26,115 @@ const nextConfig = {
   },
 
   async redirects() {
+    const blogSlugs = [
+      "dhgate-stuck-in-customs",
+      "where-to-find-dhgate-tracking-number",
+      "dhgate-dispute-when-tracking-stuck",
+      "dhgate-yanwen-yunexpress-tracking",
+      "how-long-does-dhgate-take",
+      "dhgate-tracking-statuses-explained",
+      "dhgate-delivered-but-not-received",
+      "dhgate-tracking-shows-no-updates-yet",
+      "how-to-track-your-dhgate-order-in-2026",
+      "dhgate-shipping-methods-guide",
+    ];
+
+    const rootToBlog = blogSlugs.map((slug) => ({
+      source: `/${slug}`,
+      destination: `/blog/${slug}`,
+      permanent: true,
+    }));
+
     return [
       { source: "/about", destination: "/about-us", permanent: true },
       { source: "/privacy", destination: "/privacy-policy", permanent: true },
       { source: "/contact", destination: "/contact-us", permanent: true },
-      { source: "/blog", destination: "/category/blog", permanent: true },
+      { source: "/category/blog", destination: "/blog", permanent: true },
+      ...rootToBlog,
+      // Legacy AliExpress / JCEX / removed post URLs
       {
         source: "/aliexpress-tracking-shows-no-updates-yet",
-        destination: "/dhgate-tracking-shows-no-updates-yet",
+        destination: "/blog/dhgate-tracking-shows-no-updates-yet",
         permanent: true,
       },
       {
         source: "/aliexpress-tracking-not-updating",
-        destination: "/dhgate-tracking-shows-no-updates-yet",
+        destination: "/blog/dhgate-tracking-shows-no-updates-yet",
         permanent: true,
       },
       {
         source: "/dhgate-tracking-not-updating",
-        destination: "/dhgate-tracking-shows-no-updates-yet",
+        destination: "/blog/dhgate-tracking-shows-no-updates-yet",
         permanent: true,
       },
       {
         source: "/how-to-track-your-aliexpress-order-in-2026",
-        destination: "/how-to-track-your-dhgate-order-in-2026",
+        destination: "/blog/how-to-track-your-dhgate-order-in-2026",
         permanent: true,
       },
       {
         source: "/how-to-track-your-aliexpress-order-with-aliexpresstracking-2025-guide",
-        destination: "/how-to-track-your-dhgate-order-in-2026",
+        destination: "/blog/how-to-track-your-dhgate-order-in-2026",
         permanent: true,
       },
       {
         source: "/how-to-track-your-dhgate-shipment-guide",
-        destination: "/how-to-track-your-dhgate-order-in-2026",
+        destination: "/blog/how-to-track-your-dhgate-order-in-2026",
         permanent: true,
       },
       {
         source: "/aliexpress-shipping-methods-guide",
-        destination: "/dhgate-shipping-methods-guide",
+        destination: "/blog/dhgate-shipping-methods-guide",
         permanent: true,
       },
-      // Legacy JCEX Tracking URL redirects
       {
         source: "/how-long-does-jcex-take",
-        destination: "/how-long-does-dhgate-take",
+        destination: "/blog/how-long-does-dhgate-take",
         permanent: true,
       },
       {
         source: "/jcex-tracking-statuses-explained",
-        destination: "/dhgate-tracking-statuses-explained",
+        destination: "/blog/dhgate-tracking-statuses-explained",
         permanent: true,
       },
       {
         source: "/fake-jcex-tracking-scam",
-        destination: "/category/blog",
+        destination: "/blog",
         permanent: true,
       },
       {
         source: "/fake-dhgate-tracking-scam",
-        destination: "/category/blog",
+        destination: "/blog",
         permanent: true,
       },
       {
         source: "/jcex-delivered-but-not-received",
-        destination: "/dhgate-delivered-but-not-received",
+        destination: "/blog/dhgate-delivered-but-not-received",
         permanent: true,
       },
       {
         source: "/jcex-tracking-shows-no-updates-yet",
-        destination: "/dhgate-tracking-shows-no-updates-yet",
+        destination: "/blog/dhgate-tracking-shows-no-updates-yet",
         permanent: true,
       },
       {
         source: "/jcex-tracking-not-updating",
-        destination: "/dhgate-tracking-shows-no-updates-yet",
+        destination: "/blog/dhgate-tracking-shows-no-updates-yet",
         permanent: true,
       },
       {
         source: "/how-to-track-your-jcex-order-in-2026",
-        destination: "/how-to-track-your-dhgate-order-in-2026",
+        destination: "/blog/how-to-track-your-dhgate-order-in-2026",
         permanent: true,
       },
       {
         source: "/how-to-track-your-jcex-shipment-guide",
-        destination: "/how-to-track-your-dhgate-order-in-2026",
+        destination: "/blog/how-to-track-your-dhgate-order-in-2026",
         permanent: true,
       },
       {
         source: "/jcex-shipping-methods-guide",
-        destination: "/dhgate-shipping-methods-guide",
+        destination: "/blog/dhgate-shipping-methods-guide",
         permanent: true,
       },
     ];

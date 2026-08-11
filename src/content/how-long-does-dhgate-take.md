@@ -57,7 +57,7 @@ Consolidated networks keep costs low. Many US/EU economy shipments take **15–3
 
 ### Compare methods in more detail
 
-See our [DHgate shipping methods guide](/dhgate-shipping-methods-guide) for pros, cons, and when to choose each option.
+See our [DHgate shipping methods guide](/blog/dhgate-shipping-methods-guide) for pros, cons, and when to choose each option.
 
 ## What Affects How Long DHgate Takes?
 
@@ -79,7 +79,7 @@ See our [DHgate shipping methods guide](/dhgate-shipping-methods-guide) for pros
 | Arrival + import customs | 1–10 days | Arrived at destination country |
 | Local delivery | 1–7 days | Out for delivery → Delivered |
 
-Quiet gaps during international transit are normal. For stuck timelines, read [DHgate tracking shows no updates yet](/dhgate-tracking-shows-no-updates-yet).
+Quiet gaps during international transit are normal. For stuck timelines, read [DHgate tracking shows no updates yet](/blog/dhgate-tracking-shows-no-updates-yet).
 
 ## How to Estimate *Your* Package’s ETA
 
@@ -99,7 +99,7 @@ Use the seller’s promised window first. As a practical rule of thumb:
 | Standard | ~30–45 days |
 | Economy | ~45–60 days |
 
-Before opening a dispute, confirm whether tracking shows customs hold, failed delivery, or a [delivered-but-not-received](/dhgate-delivered-but-not-received) status.
+Before opening a dispute, confirm whether tracking shows customs hold, failed delivery, or a [delivered-but-not-received](/blog/dhgate-delivered-but-not-received) status.
 
 ## FAQs
 

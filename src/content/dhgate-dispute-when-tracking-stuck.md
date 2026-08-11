@@ -16,7 +16,7 @@ Opening too early can close a still-moving parcel. Waiting too long can expire *
 | Clear **fake / reused** tracking | Dispute with proof |
 | Marked **delivered** but nothing arrived | Check locations first, then dispute |
 
-Related guides: [no updates yet](/dhgate-tracking-shows-no-updates-yet), [stuck in customs](/dhgate-stuck-in-customs), [delivered but not received](/dhgate-delivered-but-not-received).
+Related guides: [no updates yet](/blog/dhgate-tracking-shows-no-updates-yet), [stuck in customs](/blog/dhgate-stuck-in-customs), [delivered but not received](/blog/dhgate-delivered-but-not-received).
 
 ## Know Your Buyer Protection Clock
 

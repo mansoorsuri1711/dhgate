@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ARTICLES, BRAND, IMAGES, ROUTES } from "@/lib/siteConfig";
+import { ARTICLES, BRAND, IMAGES, ROUTES, articlePath } from "@/lib/siteConfig";
 
 export default function Footer() {
   return (
@@ -76,7 +76,7 @@ export default function Footer() {
             <ul className="space-y-2.5 text-sm">
               {ARTICLES.slice(0, 4).map((a) => (
                 <li key={a.slug}>
-                  <Link href={`/${a.slug}`} className="hover:text-brand transition-colors line-clamp-1">
+                  <Link href={articlePath(a.slug)} className="hover:text-brand transition-colors line-clamp-1">
                     {a.title}
                   </Link>
                 </li>

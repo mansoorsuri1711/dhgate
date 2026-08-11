@@ -26,7 +26,7 @@ This glossary explains the most common **DHgate tracking statuses**, what they m
 
 The seller or warehouse created a tracking number. **No physical scan** may exist yet.
 
-**What to do:** Wait **3–7 days** for the first acceptance scan. If nothing appears, ask the seller for dispatch proof. Related: [no updates yet](/dhgate-tracking-shows-no-updates-yet).
+**What to do:** Wait **3–7 days** for the first acceptance scan. If nothing appears, ask the seller for dispatch proof. Related: [no updates yet](/blog/dhgate-tracking-shows-no-updates-yet).
 
 ### Picked up / Accepted / Arrived at sorting center
 
@@ -40,7 +40,7 @@ DHgate or a partner has the parcel. Sorting and consolidation toward an export g
 
 The package left the origin network or boarded international transport. **Multi-day silence is normal** while the parcel is on a plane or in a consolidated container.
 
-**What to do:** Keep tracking weekly. Long gaps alone do not mean the parcel is lost — see [no updates yet](/dhgate-tracking-shows-no-updates-yet).
+**What to do:** Keep tracking weekly. Long gaps alone do not mean the parcel is lost — see [no updates yet](/blog/dhgate-tracking-shows-no-updates-yet).
 
 ### Arrived at transit hub / Departed facility
 
@@ -98,7 +98,7 @@ The package is on a delivery vehicle for an attempt today (or the carrier’s ne
 
 The logistics chain closed the shipment. Delivery may be to your door, mailbox, locker, reception, or a neighbor.
 
-**What to do if you have nothing:** Follow [delivered but not received](/dhgate-delivered-but-not-received).
+**What to do if you have nothing:** Follow [delivered but not received](/blog/dhgate-delivered-but-not-received).
 
 ## Exception & Problem Statuses
 
