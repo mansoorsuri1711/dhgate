@@ -1,7 +1,7 @@
 import { SITE_ORIGIN } from "@/lib/siteConfig";
 
 export function GET() {
-  const body = `# robots.txt for jcextracking.net
+  const body = `# robots.txt for dhgatetracking.org
 
 User-agent: *
 Allow: /

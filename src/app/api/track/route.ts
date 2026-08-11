@@ -48,8 +48,20 @@ function cacheSet(key: string, data: Normalized) {
   cache.set(key, { expires: Date.now() + CACHE_TTL_MS, data });
 }
 
+/** Prefer results that include real scan events (not just an empty shell). */
+function hasUsefulTracking(data: Normalized | null): data is Normalized {
+  if (!data) return false;
+  if (data.events.length > 0) return true;
+  const status = (data.status || "").toLowerCase();
+  if (!status) return false;
+  if (status.includes("no tracking") || status.includes("not found") || status === "unknown") {
+    return false;
+  }
+  return Boolean(data.latest_summary || data.origin || data.destination);
+}
+
 /**
- * Cainiao Global Express — free, no API key (same provider as WordPress settings).
+ * Cainiao Global Express — free, no API key.
  * https://global.cainiao.com/global/detail.json?mailNos=…&lang=en-US&language=en-US
  */
 async function trackViaCainiao(
@@ -65,7 +77,7 @@ async function trackViaCainiao(
     headers: {
       Accept: "application/json, text/plain, */*",
       "User-Agent":
-        "Mozilla/5.0 (compatible; JCEXTracking/1.0; +https://jcextracking.net)",
+        "Mozilla/5.0 (compatible; DHgateTracking/1.0; +https://dhgatetracking.org)",
       Referer: "https://global.cainiao.com/",
     },
     cache: "no-store",
@@ -97,16 +109,12 @@ async function trackViaCainiao(
 
   const status =
     mod.statusDesc ||
-    (events[0]?.status) ||
+    events[0]?.status ||
     mod.noTrackingDataDesc ||
     (mod.status === "SELLER_PREPARING" ? "Awaiting seller dispatch" : "") ||
     (events.length ? "In Transit" : "No tracking updates yet");
 
-  const latest =
-    events[0]?.description ||
-    mod.statusDesc ||
-    mod.noTrackingDataDesc ||
-    "";
+  const latest = events[0]?.description || mod.statusDesc || mod.noTrackingDataDesc || "";
 
   const days =
     mod.daysNumberOfCurrentStatus != null && mod.daysNumberOfCurrentStatus !== ""
@@ -168,17 +176,20 @@ async function trackVia17Track(
   const key = process.env.TRACKING_API_KEY;
   if (!key) return null;
 
+  // 17TRACK uses numeric carrier IDs; 0 = auto-detect when we only have a slug.
+  const payload = [{ number: trackingNumber, carrier: 0 }];
+
   await fetch("https://api.17track.net/track/v2.2/register", {
     method: "POST",
     headers: { "Content-Type": "application/json", "17token": key },
-    body: JSON.stringify([{ number: trackingNumber, carrier: 0 }]),
+    body: JSON.stringify(payload),
     cache: "no-store",
   });
 
   const res = await fetch("https://api.17track.net/track/v2.2/gettrackinfo", {
     method: "POST",
     headers: { "Content-Type": "application/json", "17token": key },
-    body: JSON.stringify([{ number: trackingNumber, carrier: 0 }]),
+    body: JSON.stringify(payload),
     cache: "no-store",
   });
 
@@ -218,11 +229,12 @@ async function trackVia17Track(
   };
 }
 
+/** TrackingMore realtime — uses string courier_code when Choose Carrier is set. */
 async function trackViaTrackingMore(
   trackingNumber: string,
   carrierCode: string
 ): Promise<Normalized | null> {
-  const key = process.env.TRACKINGMORE_API_KEY || process.env.TRACKING_API_KEY;
+  const key = process.env.TRACKINGMORE_API_KEY;
   if (!key) return null;
 
   const res = await fetch("https://api.trackingmore.com/v4/trackings/realtime", {
@@ -269,6 +281,159 @@ async function trackViaTrackingMore(
   };
 }
 
+/**
+ * Track123 free tier (~50 shipments/mo) — accepts courierCode string.
+ * Docs: https://docs.track123.com/reference/request
+ */
+async function trackViaTrack123(
+  trackingNumber: string,
+  carrierCode: string
+): Promise<Normalized | null> {
+  const key = process.env.TRACK123_API_KEY;
+  if (!key) return null;
+
+  const headers = {
+    "Content-Type": "application/json",
+    Accept: "application/json",
+    "Track123-Api-Secret": key,
+  };
+
+  const importPayload = carrierCode
+    ? [{ trackNo: trackingNumber, courierCode: carrierCode }]
+    : [{ trackNo: trackingNumber }];
+
+  await fetch("https://api.track123.com/gateway/open-api/tk/v2/track/import", {
+    method: "POST",
+    headers,
+    body: JSON.stringify(importPayload),
+    cache: "no-store",
+  });
+
+  const res = await fetch("https://api.track123.com/gateway/open-api/tk/v2/track/query", {
+    method: "POST",
+    headers,
+    body: JSON.stringify({ trackNos: [trackingNumber] }),
+    cache: "no-store",
+  });
+
+  if (!res.ok) return null;
+  const json = await res.json();
+
+  const rows = Array.isArray(json?.data)
+    ? json.data
+    : Array.isArray(json?.data?.list)
+      ? json.data.list
+      : Array.isArray(json?.data?.data)
+        ? json.data.data
+        : [];
+
+  const row = rows.find(
+    (r: { trackNo?: string; trackingNumber?: string }) =>
+      (r.trackNo || r.trackingNumber || "") === trackingNumber
+  ) || rows[0];
+
+  if (!row) return null;
+
+  const rawEvents =
+    row.trackingDetails ||
+    row.trackDetails ||
+    row.details ||
+    row.events ||
+    row.trackInfo ||
+    [];
+
+  const events: TrackEvent[] = (Array.isArray(rawEvents) ? rawEvents : []).map(
+    (e: Record<string, unknown>) => {
+      const date = String(e.eventTime || e.time || e.date || e.checkpoint_date || "");
+      const description = String(
+        e.eventDetail || e.description || e.trackingDetail || e.detail || e.status || ""
+      );
+      const location = String(e.location || e.address || e.city || "");
+      return {
+        date,
+        status: description,
+        location,
+        description,
+      };
+    }
+  );
+
+  return {
+    carrier: String(row.courierCode || row.courierName || carrierCode || "Unknown"),
+    status: String(row.transitStatus || row.status || events[0]?.status || "Unknown"),
+    events,
+    origin: String(row.originCountry || row.origin || ""),
+    destination: String(row.destinationCountry || row.destination || ""),
+    latest_summary: events[0]?.description || String(row.lastEvent || ""),
+    days_in_transit: "",
+    sync_time: new Date().toISOString(),
+  };
+}
+
+/** Carrier-aware providers that honor Choose Carrier (need free-tier API keys). */
+async function trackViaCarrierAware(
+  trackingNumber: string,
+  carrierCode: string
+): Promise<Normalized | null> {
+  return (
+    (await trackViaTrackingMore(trackingNumber, carrierCode)) ||
+    (await trackViaTrack123(trackingNumber, carrierCode))
+  );
+}
+
+async function resolveTracking(
+  provider: string,
+  trackingNumber: string,
+  carrierCode: string
+): Promise<Normalized | null> {
+  if (provider === "cainiao") {
+    const cainiao = await trackViaCainiao(trackingNumber, carrierCode);
+    if (hasUsefulTracking(cainiao)) return cainiao;
+    // If a carrier was chosen and a free-quota key exists, try those next.
+    if (carrierCode) {
+      const aware = await trackViaCarrierAware(trackingNumber, carrierCode);
+      if (hasUsefulTracking(aware)) return aware;
+    }
+    return (
+      cainiao ||
+      (await trackViaCarrierAware(trackingNumber, carrierCode)) ||
+      (await trackVia17Track(trackingNumber, carrierCode))
+    );
+  }
+
+  if (provider === "wordpress") {
+    return trackViaWordpressProxy(trackingNumber, carrierCode);
+  }
+
+  if (provider === "17track") {
+    return trackVia17Track(trackingNumber, carrierCode);
+  }
+
+  if (provider === "trackingmore") {
+    return trackViaTrackingMore(trackingNumber, carrierCode);
+  }
+
+  if (provider === "track123") {
+    return trackViaTrack123(trackingNumber, carrierCode);
+  }
+
+  // auto (default): carrier-aware first when selected, then free Cainiao, then key fallbacks
+  if (carrierCode) {
+    const aware = await trackViaCarrierAware(trackingNumber, carrierCode);
+    if (hasUsefulTracking(aware)) return aware;
+  }
+
+  const cainiao = await trackViaCainiao(trackingNumber, carrierCode);
+  if (hasUsefulTracking(cainiao)) return cainiao;
+
+  return (
+    (await trackViaCarrierAware(trackingNumber, carrierCode)) ||
+    (await trackVia17Track(trackingNumber, carrierCode)) ||
+    (await trackViaWordpressProxy(trackingNumber, carrierCode)) ||
+    cainiao
+  );
+}
+
 export async function POST(req: NextRequest) {
   let body: TrackBody;
   try {
@@ -293,29 +458,10 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ success: true, data, cached: true });
   }
 
-  const provider = (process.env.TRACKING_PROVIDER || "cainiao").toLowerCase();
+  const provider = (process.env.TRACKING_PROVIDER || "auto").toLowerCase();
 
   try {
-    let data: Normalized | null = null;
-
-    if (provider === "cainiao" || provider === "auto") {
-      data = await trackViaCainiao(trackingNumber, carrierCode);
-    }
-    if (!data && (provider === "wordpress" || provider === "auto")) {
-      data = await trackViaWordpressProxy(trackingNumber, carrierCode);
-    }
-    if (!data && provider === "17track") {
-      data = await trackVia17Track(trackingNumber, carrierCode);
-    }
-    if (!data && (provider === "trackingmore" || provider === "auto")) {
-      data = await trackViaTrackingMore(trackingNumber, carrierCode);
-    }
-
-    if (!data && provider === "auto") {
-      data =
-        (await trackViaCainiao(trackingNumber, carrierCode)) ||
-        (await trackViaWordpressProxy(trackingNumber, carrierCode));
-    }
+    let data = await resolveTracking(provider, trackingNumber, carrierCode);
 
     if (!data) {
       return NextResponse.json(

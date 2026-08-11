@@ -41,7 +41,7 @@ export default function Header() {
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white shadow-sm">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2.5 group" aria-label={`${BRAND.name} home`}>
-          <span className="relative h-9 w-9 overflow-hidden rounded-lg shadow-sm ring-1 ring-navy-100">
+          <span className="relative h-9 w-9 overflow-hidden rounded-lg shadow-sm ring-1 ring-black/10">
             <Image
               src={IMAGES.logo}
               alt={`${BRAND.name} logo`}
@@ -52,8 +52,8 @@ export default function Header() {
             />
           </span>
           <span className="font-display text-lg font-bold tracking-tight text-ink group-hover:text-navy-800 transition-colors md:text-xl">
-            <span className="text-brand">JC</span>
-            <span className="text-navy-800">EX</span>
+            <span className="text-ink">DH</span>
+            <span className="text-brand">gate</span>
             <span className="ml-1.5 font-semibold text-ink">Tracking</span>
           </span>
         </Link>

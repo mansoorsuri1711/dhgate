@@ -216,13 +216,13 @@ export default function TrackingWidget() {
                       type="search"
                       value={search}
                       onChange={(e) => setSearch(e.target.value)}
-                      placeholder="Search carriers (JCEX, DHL, Yun Express…)"
+                      placeholder="Search carriers (Yun Express, DHL, Cainiao…)"
                       className="w-full rounded-xl border border-slate-200 px-3 py-2.5 text-sm text-ink focus:border-navy-500 focus:outline-none focus:ring-2 focus:ring-navy-500/20"
                       autoFocus
                     />
                     <p className="mt-2 text-xs text-ink-mute">
                       {filtered.length} carrier{filtered.length === 1 ? "" : "s"}
-                      {!deferredSearch.trim() ? " · popular JCEX & partner carriers listed first" : ""}
+                      {!deferredSearch.trim() ? " · popular DHgate & partner carriers listed first" : ""}
                     </p>
                   </div>
 
@@ -289,11 +289,11 @@ export default function TrackingWidget() {
           <button
             type="submit"
             disabled={loading}
-            className="flex shrink-0 items-center justify-center bg-brand px-5 text-white transition hover:bg-brand-dark disabled:opacity-70 focus-ring"
+            className="flex shrink-0 items-center justify-center bg-brand px-5 text-ink transition hover:bg-brand-dark disabled:opacity-70 focus-ring"
             aria-label="Track package"
           >
             {loading ? (
-              <span className="h-5 w-5 animate-spin rounded-full border-2 border-white/40 border-t-white" />
+              <span className="h-5 w-5 animate-spin rounded-full border-2 border-ink/30 border-t-ink" />
             ) : (
               <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-4.35-4.35M11 18a7 7 0 100-14 7 7 0 000 14z" />
@@ -307,7 +307,7 @@ export default function TrackingWidget() {
             <button
               type="button"
               onClick={() => setModalOpen(true)}
-              className="inline-flex items-center gap-2 rounded-xl bg-brand px-4 py-2.5 text-sm font-bold uppercase tracking-wide text-white shadow-md transition hover:bg-brand-dark focus-ring"
+              className="inline-flex items-center gap-2 rounded-xl bg-brand px-4 py-2.5 text-sm font-bold uppercase tracking-wide text-ink shadow-md transition hover:bg-brand-dark focus-ring"
             >
               Choose Carrier
             </button>

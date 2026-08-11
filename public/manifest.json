@@ -1,11 +1,11 @@
 {
-  "name": "JCEX Tracking",
-  "short_name": "JCEX Tracking",
-  "description": "Track JCEX Express packages worldwide with real-time shipment updates.",
+  "name": "DHgate Tracking",
+  "short_name": "DHgate Tracking",
+  "description": "Track DHgate packages worldwide with real-time shipment updates.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#F5F7FB",
-  "theme_color": "#0A2A5C",
+  "background_color": "#F7F6F3",
+  "theme_color": "#2D2D2D",
   "icons": [
     {
       "src": "/favicon.webp",
@@ -14,7 +14,7 @@
       "purpose": "any maskable"
     },
     {
-      "src": "/images/jcex-tracking-logo.webp",
+      "src": "/images/dhgate-tracking-logo.webp",
       "sizes": "512x512",
       "type": "image/webp",
       "purpose": "any"

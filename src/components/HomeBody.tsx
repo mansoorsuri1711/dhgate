@@ -23,7 +23,7 @@ export default function HomeBody({
               Why Choose Us?
             </h2>
             <p className="mt-2 max-w-2xl text-ink-mute">
-              Built for JCEX Express parcels — clear updates, multi-carrier support, and a simple tracking flow.
+              Built for DHgate parcels — clear updates, multi-carrier support, and a simple tracking flow.
             </p>
           </FadeIn>
           <div className="mt-10">
@@ -59,7 +59,7 @@ export default function HomeBody({
           <FadeIn>
             <p className="section-kicker">Help center</p>
             <h2 className="font-display text-2xl font-bold text-ink md:text-3xl">
-              FAQs About JCEX Tracking
+              FAQs About DHgate Tracking
             </h2>
             <p className="mt-2 mb-8 text-ink-mute">
               Quick answers to the questions shoppers ask most.

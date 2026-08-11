@@ -5,8 +5,8 @@ import { getMarkdown, stripLeadingH1 } from "@/lib/content";
 import { BRAND, ROUTES, SITE_ORIGIN } from "@/lib/siteConfig";
 
 const PAGE_URL = `${SITE_ORIGIN}${ROUTES.privacy}`;
-const PAGE_TITLE = "Privacy Policy - JCEX Tracking";
-const PAGE_DESCRIPTION = "Privacy Policy of jcextracking.net";
+const PAGE_TITLE = "Privacy Policy - DHgate Tracking";
+const PAGE_DESCRIPTION = "Privacy Policy of dhgatetracking.org";
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },

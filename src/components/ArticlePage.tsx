@@ -73,7 +73,7 @@ export default function ArticlePage({
     publisher: {
       "@type": "Organization",
       name: BRAND.name,
-      logo: { "@type": "ImageObject", url: `${SITE_ORIGIN}/images/jcex-tracking-logo.webp` },
+      logo: { "@type": "ImageObject", url: `${SITE_ORIGIN}/images/dhgate-tracking-logo.webp` },
     },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
   };

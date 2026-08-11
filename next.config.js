@@ -16,7 +16,7 @@ const nextConfig = {
       },
       {
         protocol: "https",
-        hostname: "jcextracking.net",
+        hostname: "dhgatetracking.org",
       },
     ],
     formats: ["image/webp"],
@@ -33,32 +33,78 @@ const nextConfig = {
       { source: "/blog", destination: "/category/blog", permanent: true },
       {
         source: "/aliexpress-tracking-shows-no-updates-yet",
-        destination: "/jcex-tracking-shows-no-updates-yet",
+        destination: "/dhgate-tracking-shows-no-updates-yet",
         permanent: true,
       },
       {
         source: "/aliexpress-tracking-not-updating",
-        destination: "/jcex-tracking-shows-no-updates-yet",
+        destination: "/dhgate-tracking-shows-no-updates-yet",
         permanent: true,
       },
       {
-        source: "/jcex-tracking-not-updating",
-        destination: "/jcex-tracking-shows-no-updates-yet",
+        source: "/dhgate-tracking-not-updating",
+        destination: "/dhgate-tracking-shows-no-updates-yet",
         permanent: true,
       },
       {
         source: "/how-to-track-your-aliexpress-order-in-2026",
-        destination: "/how-to-track-your-jcex-order-in-2026",
+        destination: "/how-to-track-your-dhgate-order-in-2026",
         permanent: true,
       },
       {
         source: "/how-to-track-your-aliexpress-order-with-aliexpresstracking-2025-guide",
-        destination: "/how-to-track-your-jcex-shipment-guide",
+        destination: "/how-to-track-your-dhgate-shipment-guide",
         permanent: true,
       },
       {
         source: "/aliexpress-shipping-methods-guide",
-        destination: "/jcex-shipping-methods-guide",
+        destination: "/dhgate-shipping-methods-guide",
+        permanent: true,
+      },
+      // Legacy JCEX Tracking URL redirects
+      {
+        source: "/how-long-does-jcex-take",
+        destination: "/how-long-does-dhgate-take",
+        permanent: true,
+      },
+      {
+        source: "/jcex-tracking-statuses-explained",
+        destination: "/dhgate-tracking-statuses-explained",
+        permanent: true,
+      },
+      {
+        source: "/fake-jcex-tracking-scam",
+        destination: "/fake-dhgate-tracking-scam",
+        permanent: true,
+      },
+      {
+        source: "/jcex-delivered-but-not-received",
+        destination: "/dhgate-delivered-but-not-received",
+        permanent: true,
+      },
+      {
+        source: "/jcex-tracking-shows-no-updates-yet",
+        destination: "/dhgate-tracking-shows-no-updates-yet",
+        permanent: true,
+      },
+      {
+        source: "/jcex-tracking-not-updating",
+        destination: "/dhgate-tracking-shows-no-updates-yet",
+        permanent: true,
+      },
+      {
+        source: "/how-to-track-your-jcex-order-in-2026",
+        destination: "/how-to-track-your-dhgate-order-in-2026",
+        permanent: true,
+      },
+      {
+        source: "/how-to-track-your-jcex-shipment-guide",
+        destination: "/how-to-track-your-dhgate-shipment-guide",
+        permanent: true,
+      },
+      {
+        source: "/jcex-shipping-methods-guide",
+        destination: "/dhgate-shipping-methods-guide",
         permanent: true,
       },
     ];
@@ -95,7 +141,7 @@ const nextConfig = {
               "style-src 'self' 'unsafe-inline'",
               "img-src 'self' data: https:",
               "font-src 'self' data:",
-              "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://pagead2.googlesyndication.com https://api.17track.net https://api.trackingmore.com https://jcextracking.net",
+              "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://pagead2.googlesyndication.com https://api.17track.net https://api.trackingmore.com https://dhgatetracking.org",
               "frame-src 'self' https://googleads.g.doubleclick.net https://tpc.googlesyndication.com",
               "frame-ancestors 'none'",
               "base-uri 'self'",

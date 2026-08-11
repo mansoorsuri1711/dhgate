@@ -5,8 +5,8 @@ import { getMarkdown, stripLeadingH1 } from "@/lib/content";
 import { BRAND, ROUTES, SITE_ORIGIN, SOCIAL } from "@/lib/siteConfig";
 
 const PAGE_URL = `${SITE_ORIGIN}${ROUTES.disclaimer}`;
-const PAGE_TITLE = "Disclaimer - JCEX Tracking";
-const PAGE_DESCRIPTION = "Disclaimer for https://jcextracking.net/";
+const PAGE_TITLE = "Disclaimer - DHgate Tracking";
+const PAGE_DESCRIPTION = "Disclaimer for https://dhgatetracking.org/";
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },

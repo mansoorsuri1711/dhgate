@@ -1,6 +1,6 @@
 # About Us
 
-Welcome to [jcextracking.net](/), your trusted destination for real-time JCEX Express tracking and international shipment updates. We know how exciting online shopping can be — and how stressful it feels when you’re unsure where your package is. Our mission is simple: make tracking JCEX shipments and related multi-carrier parcels easy, accurate, and hassle-free.
+Welcome to [dhgatetracking.org](/), your trusted destination for real-time DHgate tracking and international shipment updates. We know how exciting online shopping can be — and how stressful it feels when you’re unsure where your package is. Our mission is simple: make tracking DHgate shipments and related multi-carrier parcels easy, accurate, and hassle-free.
 
 ## Who We Are
 
@@ -8,10 +8,10 @@ We are a team of e-commerce and logistics enthusiasts who believe every online s
 
 ## What We Do
 
-At [jcextracking.net](/), we provide:
+At [dhgatetracking.org](/), we provide:
 
 - **Real-Time Tracking:** Know where your package is at any moment.
-- **Multi-Carrier Support:** Track JCEX Express and partner carriers in one place.
+- **Multi-Carrier Support:** Track DHgate and partner carriers in one place.
 - **Smart Notifications:** Stay informed about key milestones like “Out for Delivery” or “Delivered.”
 - **Clear Shipment Timelines:** Follow each scan event without digging through multiple carrier sites.
 
@@ -27,4 +27,4 @@ We aim to simplify global shipping visibility and make international shopping mo
 
 We value your feedback. If you have questions or suggestions, reach out via our **Contact Us** page. Together we can make online shopping easier for everyone.
 
-Track your JCEX shipments with confidence.
+Track your DHgate shipments with confidence.

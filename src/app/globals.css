@@ -3,18 +3,18 @@
 @tailwind utilities;
 
 :root {
-  --brand: #ff6a00;
-  --navy-start: #0a2a5c;
-  --navy-end: #1a56c5;
-  --coral: #ff6a00;
-  --ink: #0b1220;
-  --paper: #f5f7fb;
-  --foreground-rgb: 11, 18, 32;
-  --background-start-rgb: 245, 247, 251;
+  --brand: #ffc107;
+  --navy-start: #2d2d2d;
+  --navy-end: #545454;
+  --coral: #ffc107;
+  --ink: #2d2d2d;
+  --paper: #f7f6f3;
+  --foreground-rgb: 45, 45, 45;
+  --background-start-rgb: 247, 246, 243;
   --background-end-rgb: 255, 255, 255;
-  --feature-border: #d5e0f0;
-  --feature-title: #0d3a8a;
-  --feature-icon: #ff6a00;
+  --feature-border: #e5e0d4;
+  --feature-title: #2d2d2d;
+  --feature-icon: #ffc107;
 }
 
 html {
@@ -41,9 +41,9 @@ footer {
 
 .hero-gradient {
   background:
-    radial-gradient(ellipse 80% 60% at 20% 20%, rgba(255, 106, 0, 0.18), transparent 55%),
-    radial-gradient(ellipse 70% 50% at 90% 10%, rgba(43, 109, 224, 0.35), transparent 50%),
-    linear-gradient(145deg, #061530 0%, #0a2a5c 38%, #1246b0 78%, #1a56c5 100%);
+    radial-gradient(ellipse 85% 65% at 15% 15%, rgba(255, 193, 7, 0.28), transparent 55%),
+    radial-gradient(ellipse 70% 55% at 90% 80%, rgba(255, 193, 7, 0.14), transparent 50%),
+    linear-gradient(155deg, #1a1a1a 0%, #2d2d2d 42%, #3f3f3f 72%, #2a2a2a 100%);
 }
 
 .section-kicker {

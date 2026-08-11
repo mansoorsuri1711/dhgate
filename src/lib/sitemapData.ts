@@ -36,19 +36,19 @@ export const SITEMAP_IMAGES: SitemapImage[] = [
     path: IMAGES.logo,
     pagePath: "/",
     title: `${BRAND.name} logo`,
-    caption: "JCEX Tracking — quickly track orders and shipments",
+    caption: "DHgate Tracking — quickly track orders and shipments",
   },
   {
     path: IMAGES.brandLogo,
     pagePath: "/",
-    title: "JCEX logo",
-    caption: "JCEX brand mark used on the tracking hero",
+    title: "DHgate logo",
+    caption: "DHgate brand mark used on the tracking hero",
   },
   {
     path: IMAGES.website,
     pagePath: "/",
     title: `${BRAND.name} homepage cover`,
-    caption: "Track JCEX Express packages with real-time shipment updates",
+    caption: "Track DHgate packages with real-time shipment updates",
   },
   {
     path: IMAGES.og,

@@ -5,9 +5,9 @@ import { PageBannerPattern } from "@/components/BoxPattern";
 import { ARTICLES, BRAND, ROUTES, SITE_ORIGIN } from "@/lib/siteConfig";
 
 const PAGE_URL = `${SITE_ORIGIN}${ROUTES.blog}`;
-const PAGE_TITLE = "Blog - JCEX Tracking";
+const PAGE_TITLE = "Blog - DHgate Tracking";
 const PAGE_DESCRIPTION =
-  "JCEX tracking guides: shipping methods, delivery times, and fixes when tracking is not updating.";
+  "DHgate tracking guides: shipping methods, delivery times, and fixes when tracking is not updating.";
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },

@@ -17,15 +17,17 @@ export default function Footer() {
                 className="rounded-lg"
               />
               <span className="font-display text-lg font-bold text-white">
-                <span className="text-brand">JC</span>EX Tracking
+                <span className="text-white">DH</span>
+                <span className="text-brand">gate</span>
+                <span className="ml-1.5">Tracking</span>
               </span>
             </Link>
             <p className="mt-3 text-sm leading-relaxed text-slate-400">
-              Independent package tracking for JCEX Express and multi-carrier shipments. Real-time
+              Independent package tracking for DHgate and multi-carrier shipments. Real-time
               updates so you always know where your order is.
             </p>
             <p className="mt-3 text-xs text-slate-500">
-              Not affiliated with JCEX Express or its parent companies.
+              Not affiliated with DHgate or its parent companies.
             </p>
           </div>
 

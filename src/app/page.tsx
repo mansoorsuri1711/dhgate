@@ -8,12 +8,12 @@ import { BRAND, HOME_FAQS, IMAGES, SITE_ORIGIN } from "@/lib/siteConfig";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "JCEX Tracking | Track Orders & Shipments Worldwide",
+    absolute: "DHgate Tracking | Track Orders & Shipments Worldwide",
   },
   description: BRAND.description,
   alternates: { canonical: SITE_ORIGIN },
   openGraph: {
-    title: "JCEX Tracking | Track Orders & Shipments Worldwide",
+    title: "DHgate Tracking | Track Orders & Shipments Worldwide",
     description: BRAND.description,
     url: SITE_ORIGIN,
     siteName: BRAND.name,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "JCEX Tracking | Track Orders & Shipments Worldwide",
+    title: "DHgate Tracking | Track Orders & Shipments Worldwide",
     description: BRAND.description,
     images: [`${SITE_ORIGIN}${IMAGES.og}`],
   },
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
 
 function prepareHomeContent(raw: string) {
   let md = raw
-    .replace(/\n## \*\*FAQs About JCEX Tracking\*\*[\s\S]*$/, "")
-    .replace(/\n## FAQs About JCEX Tracking[\s\S]*$/, "")
+    .replace(/\n## \*\*FAQs About DHgate Tracking\*\*[\s\S]*$/, "")
+    .replace(/\n## FAQs About DHgate Tracking[\s\S]*$/, "")
     .replace(/^#\s+\*?\*?[^\n]+\*?\*?\s*\n+/, "")
     .replace(/\n## Why Choose Us\?[\s\S]*?(?=\n## Understanding)/, "\n")
     .replace(
@@ -40,7 +40,7 @@ function prepareHomeContent(raw: string) {
     )
     .trim();
 
-  const stepsMarker = "## How to Track Your JCEX Order Step by Step?";
+  const stepsMarker = "## How to Track Your DHgate Order Step by Step?";
   const idx = md.indexOf(stepsMarker);
   if (idx === -1) {
     return { beforeSteps: md, afterSteps: "" };

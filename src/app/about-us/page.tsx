@@ -5,9 +5,9 @@ import { getMarkdown, stripLeadingH1 } from "@/lib/content";
 import { BRAND, ROUTES, SITE_ORIGIN } from "@/lib/siteConfig";
 
 const PAGE_URL = `${SITE_ORIGIN}${ROUTES.about}`;
-const PAGE_TITLE = "About Us | JCEX Tracking";
+const PAGE_TITLE = "About Us | DHgate Tracking";
 const PAGE_DESCRIPTION =
-  "Discover jcextracking.net — real-time JCEX Express tracking, multi-carrier updates, and clear delivery timelines for international shipments.";
+  "Discover dhgatetracking.org — real-time DHgate tracking, multi-carrier updates, and clear delivery timelines for international shipments.";
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },

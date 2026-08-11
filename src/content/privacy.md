@@ -1,8 +1,8 @@
 # Privacy Policy
 
-Privacy Policy of [jcextracking.net](/)
+Privacy Policy of [dhgatetracking.org](/)
 
-At [JCEX Tracking](/), your privacy matters. This policy explains how we collect, use, and protect personal information when you use our tracking services.
+At [DHgate Tracking](/), your privacy matters. This policy explains how we collect, use, and protect personal information when you use our tracking services.
 
 **Information we collect:**
 
@@ -26,7 +26,7 @@ We use cookies to enhance experience, monitor performance, and understand how th
 
 **Your rights:**
 
-You can request deletion of your personal data at any time by contacting us at [contact@jcextracking.net](mailto:contact@jcextracking.net).
+You can request deletion of your personal data at any time by contacting us at [contact@dhgatetracking.org](mailto:contact@dhgatetracking.org).
 
 **Updates:**
 

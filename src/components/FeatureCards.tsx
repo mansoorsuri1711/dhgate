@@ -84,7 +84,7 @@ export const HOME_FEATURES: CardItem[] = [
   },
   {
     title: "Multi-Carrier Support",
-    description: "Track JCEX packages and shipments from many major carriers in one place.",
+    description: "Track DHgate packages and shipments from many major carriers in one place.",
     icon: FEATURE_ICONS.van,
   },
   {
@@ -103,8 +103,8 @@ export const HOME_FEATURES: CardItem[] = [
     icon: FEATURE_ICONS.pin,
   },
   {
-    title: "JCEX Optimized",
-    description: "Built specifically to track JCEX Express orders quickly and accurately.",
+    title: "DHgate Optimized",
+    description: "Built specifically to track DHgate orders quickly and accurately.",
     icon: FEATURE_ICONS.bag,
   },
 ];
@@ -112,7 +112,7 @@ export const HOME_FEATURES: CardItem[] = [
 export const HOME_STEPS: CardItem[] = [
   {
     title: "Enter Tracking Number",
-    description: "Paste your JCEX tracking number in the search box.",
+    description: "Paste your DHgate tracking number in the search box.",
     icon: FEATURE_ICONS.keyboard,
   },
   {

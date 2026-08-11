@@ -8,13 +8,14 @@ export type Carrier = {
 
 export const CARRIERS = carriersData as Carrier[];
 
-/** Shown first in the picker — common for JCEX / China-origin parcels */
+/** Shown first in the picker — common for DHgate / China-origin parcels */
 export const POPULAR_CARRIER_CODES = [
-  "jcex",
-  "cainiao",
+  "dhgate",
   "yun-express",
+  "cainiao",
   "yanwen",
   "4px",
+  "jcex",
   "usps",
   "dhl",
   "fedex",
