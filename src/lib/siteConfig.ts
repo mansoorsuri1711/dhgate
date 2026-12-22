@@ -8,10 +8,12 @@ export const BRAND = {
   domain: "dhgatetracking.org",
   email: "contact@dhgatetracking.org",
   twitter: "@dhgatetracking",
-  tagline: "Track Orders & Shipments Worldwide",
+  tagline: "Track Your Order by Number",
   description:
-    "DHgate Tracking helps you track DHgate orders and packages worldwide with real-time shipment updates, multi-carrier status, and clear delivery timelines.",
+    "Paste your DHgate tracking number to follow DHLink, Yanwen, USPS, and Royal Mail in one timeline. Copy the tracking number from My Orders.",
 } as const;
+
+export const HOME_TITLE = "DHgate Tracking: Track Your Order by Number";
 
 /** Official DHgate marketplace site (optional outbound link) */
 export const OFFICIAL_URL = "https://www.dhgate.com";

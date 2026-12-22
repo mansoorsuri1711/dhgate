@@ -1,7 +1,7 @@
 {
   "name": "DHgate Tracking",
   "short_name": "DHgate Tracking",
-  "description": "Track DHgate packages worldwide with real-time shipment updates.",
+  "description": "Paste your DHgate tracking number to follow DHLink and last-mile updates.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F7F6F3",

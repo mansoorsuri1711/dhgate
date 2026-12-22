@@ -4,16 +4,16 @@ import HomeHero from "@/components/HomeHero";
 import HomeBody from "@/components/HomeBody";
 import HomeGuides from "@/components/HomeGuides";
 import { getMarkdown } from "@/lib/content";
-import { BRAND, HOME_FAQS, IMAGES, SITE_ORIGIN } from "@/lib/siteConfig";
+import { BRAND, HOME_FAQS, HOME_TITLE, IMAGES, SITE_ORIGIN } from "@/lib/siteConfig";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "DHgate Tracking | Track Orders & Shipments Worldwide",
+    absolute: HOME_TITLE,
   },
   description: BRAND.description,
   alternates: { canonical: SITE_ORIGIN },
   openGraph: {
-    title: "DHgate Tracking | Track Orders & Shipments Worldwide",
+    title: HOME_TITLE,
     description: BRAND.description,
     url: SITE_ORIGIN,
     siteName: BRAND.name,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "DHgate Tracking | Track Orders & Shipments Worldwide",
+    title: HOME_TITLE,
     description: BRAND.description,
     images: [`${SITE_ORIGIN}${IMAGES.og}`],
   },

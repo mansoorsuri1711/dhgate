@@ -21,13 +21,14 @@ export default function HomeHero() {
         />
 
         <h1 className="font-display text-4xl font-extrabold tracking-tight text-white drop-shadow-sm sm:text-5xl md:text-6xl">
+          Track Your{" "}
           <span className="text-white">DH</span>
           <span className="text-brand">gate</span>
-          <span className="ml-2 text-white sm:ml-3">Tracking</span>
+          {" "}Order
         </h1>
 
         <p className="mt-3 max-w-xl text-lg text-white/90 md:text-xl">
-          Track orders &amp; shipments worldwide
+          Paste the tracking number from My Orders. Follow DHLink and last-mile updates.
         </p>
 
         <p className="mt-2 text-sm font-medium tracking-wide text-white/70">

@@ -6,7 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollToTopWrapper from "@/components/ScrollToTopWrapper";
 import WebVitalsTracker from "@/components/WebVitalsTracker";
-import { BRAND, IMAGES, SITE_ORIGIN } from "@/lib/siteConfig";
+import { BRAND, HOME_TITLE, IMAGES, SITE_ORIGIN } from "@/lib/siteConfig";
 
 const display = Outfit({
   subsets: ["latin"],
@@ -36,7 +36,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
   title: {
-    default: "DHgate Tracking | Track Orders & Shipments Worldwide",
+    default: HOME_TITLE,
     template: `%s | ${BRAND.name}`,
   },
   description: BRAND.description,
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
     canonical: SITE_ORIGIN,
   },
   openGraph: {
-    title: "DHgate Tracking | Track Orders & Shipments Worldwide",
+    title: HOME_TITLE,
     description: BRAND.description,
     url: SITE_ORIGIN,
     siteName: BRAND.name,
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "DHgate Tracking | Track Orders & Shipments Worldwide",
+    title: HOME_TITLE,
     description: BRAND.description,
     creator: BRAND.twitter,
     images: [`${SITE_ORIGIN}${IMAGES.og}`],

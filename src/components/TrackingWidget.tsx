@@ -281,7 +281,7 @@ export default function TrackingWidget() {
               setTrackingNumber(e.target.value);
               if (error) setError(null);
             }}
-            placeholder="Enter tracking number"
+            placeholder="Paste DHgate tracking number"
             required
             autoComplete="off"
             className="min-w-0 flex-1 border-0 bg-transparent px-5 py-4 text-base text-ink placeholder:text-slate-400 focus:outline-none focus:ring-0"
