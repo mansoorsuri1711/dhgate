@@ -10,10 +10,10 @@ export const BRAND = {
   twitter: "@dhgatetracking",
   tagline: "Track Your Order by Number",
   description:
-    "Paste your DHgate tracking number to follow DHLink, Yanwen, USPS, and Royal Mail in one timeline. Copy the tracking number from My Orders.",
+    "Check the live status of your DHgate order. Paste the tracking number from My Orders for DHLink and last-mile updates.",
 } as const;
 
-export const HOME_TITLE = "DHgate Tracking: Track Your Order by Number";
+export const HOME_TITLE = "DHgate Tracking: Check Live Status of Your Order";
 
 /** Official DHgate marketplace site (optional outbound link) */
 export const OFFICIAL_URL = "https://www.dhgate.com";

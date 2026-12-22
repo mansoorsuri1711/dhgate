@@ -21,10 +21,9 @@ export default function HomeHero() {
         />
 
         <h1 className="font-display text-4xl font-extrabold tracking-tight text-white drop-shadow-sm sm:text-5xl md:text-6xl">
-          Track Your{" "}
           <span className="text-white">DH</span>
           <span className="text-brand">gate</span>
-          {" "}Order
+          <span className="ml-2 text-white sm:ml-3">Tracking</span>
         </h1>
 
         <p className="mt-3 max-w-xl text-lg text-white/90 md:text-xl">
