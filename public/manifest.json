@@ -1,7 +1,7 @@
 {
   "name": "DHgate Tracking",
   "short_name": "DHgate Tracking",
-  "description": "Paste your DHgate tracking number to follow DHLink and last-mile updates.",
+  "description": "Track your DHgate package by number. Paste the tracking number from My Orders.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F7F6F3",

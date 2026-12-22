@@ -8,12 +8,12 @@ export const BRAND = {
   domain: "dhgatetracking.org",
   email: "contact@dhgatetracking.org",
   twitter: "@dhgatetracking",
-  tagline: "Track Your Order by Number",
+  tagline: "Track Your Package by Number",
   description:
-    "Check the live status of your DHgate order. Paste the tracking number from My Orders for DHLink and last-mile updates.",
+    "Track your DHgate package by number. Paste the tracking number from My Orders for DHLink and last-mile updates.",
 } as const;
 
-export const HOME_TITLE = "DHgate Tracking: Check Live Status of Your Order";
+export const HOME_TITLE = "DHgate Tracking: Track Your Package by Number";
 
 /** Official DHgate marketplace site (optional outbound link) */
 export const OFFICIAL_URL = "https://www.dhgate.com";
