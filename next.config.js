@@ -27,6 +27,9 @@ const nextConfig = {
 
   async redirects() {
     const blogSlugs = [
+      "dhlink-tracking",
+      "dhgate-invalid-tracking-number",
+      "dhgate-last-mile-tracking-number",
       "dhgate-stuck-in-customs",
       "where-to-find-dhgate-tracking-number",
       "dhgate-dispute-when-tracking-stuck",
@@ -104,7 +107,7 @@ const nextConfig = {
       },
       {
         source: "/fake-dhgate-tracking-scam",
-        destination: "/blog",
+        destination: "/blog/dhgate-invalid-tracking-number",
         permanent: true,
       },
       {

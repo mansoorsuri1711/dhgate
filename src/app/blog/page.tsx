@@ -5,9 +5,9 @@ import { PageBannerPattern } from "@/components/BoxPattern";
 import { ARTICLES, BRAND, ROUTES, SITE_ORIGIN, articlePath } from "@/lib/siteConfig";
 
 const PAGE_URL = `${SITE_ORIGIN}${ROUTES.blog}`;
-const PAGE_TITLE = "Blog - DHgate Tracking";
+const PAGE_TITLE = "DHgate Tracking Guides: DHLink, Delays & Delivery Help";
 const PAGE_DESCRIPTION =
-  "DHgate tracking guides: shipping methods, delivery times, and fixes when tracking is not updating.";
+  "DHgate tracking guides for finding your number, DHLink, stalled updates, customs, last-mile handoffs, and disputes when a parcel is late or missing.";
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -31,7 +31,9 @@ export default function BlogIndexPage() {
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-white/70">
             Guides & tips
           </p>
-          <h1 className="font-display text-3xl font-extrabold tracking-tight md:text-4xl">Blog</h1>
+          <h1 className="font-display text-3xl font-extrabold tracking-tight md:text-4xl">
+            DHgate tracking guides
+          </h1>
           <p className="mt-3 max-w-2xl text-base leading-relaxed text-white/85 md:text-lg">
             {PAGE_DESCRIPTION}
           </p>

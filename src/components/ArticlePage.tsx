@@ -5,8 +5,8 @@ import type { Metadata } from "next";
 import { PageBannerPattern } from "@/components/BoxPattern";
 import MarkdownContent from "@/components/MarkdownContent";
 import { FadeIn } from "@/components/motion/Motion";
-import { getMarkdown, stripLeadingH1 } from "@/lib/content";
-import { ARTICLES, BRAND, ROUTES, SITE_ORIGIN, articlePath } from "@/lib/siteConfig";
+import { extractFaqs, getMarkdown, stripLeadingH1 } from "@/lib/content";
+import { ARTICLES, BRAND, ROUTES, SITE_ORIGIN, articlePath, relatedArticles } from "@/lib/siteConfig";
 
 type ArticleMeta = (typeof ARTICLES)[number];
 
@@ -59,7 +59,8 @@ export default function ArticlePage({
   const raw = getMarkdown(contentSlug || article.slug);
   const content = stripLeadingH1(raw);
   const url = `${SITE_ORIGIN}${articlePath(article.slug)}`;
-  const related = ARTICLES.filter((a) => a.slug !== article.slug).slice(0, 3);
+  const related = relatedArticles(article.slug);
+  const faqs = extractFaqs(raw);
 
   const schema = {
     "@context": "https://schema.org",
@@ -88,10 +89,26 @@ export default function ArticlePage({
     ],
   };
 
+  const faqSchema =
+    faqs.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqs.map((faq) => ({
+            "@type": "Question",
+            name: faq.q,
+            acceptedAnswer: { "@type": "Answer", text: faq.a },
+          })),
+        }
+      : null;
+
   return (
     <>
       <Script id={`article-schema-${article.slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <Script id={`breadcrumb-${article.slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
+      {faqSchema && (
+        <Script id={`faq-schema-${article.slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      )}
 
       <article className="bg-paper">
         <header className="relative overflow-hidden border-b border-navy-900/10 bg-gradient-to-br from-navy-950 via-navy-900 to-navy-700 text-white">

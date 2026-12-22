@@ -44,7 +44,7 @@ If the app only shows “shipped” without a code, pull down to refresh or chec
 - **Order remarks** after a logistics update  
 - A **second (last-mile) number** once the parcel clears customs (USPS, Royal Mail, etc.)
 
-When a new local number appears, track **both** codes on [DHgateTracking.org](/).
+When a new local number appears, track **both** codes on [DHgateTracking.org](/). DHLink orders may also show a **Last Leg No.** after the destination carrier takes over. See [last-mile tracking](/blog/dhgate-last-mile-tracking-number) and [DHLink tracking](/blog/dhlink-tracking).
 
 ## What DHgate Tracking Numbers Look Like
 

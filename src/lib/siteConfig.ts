@@ -43,6 +43,48 @@ export const IMAGES = {
 
 export const ARTICLES = [
   {
+    slug: "dhlink-tracking",
+    title: "DHLink Tracking in English: How to Follow a DHgate Parcel",
+    metaTitle: "DHLink Tracking in English: DHgate Parcels Explained (2026)",
+    description:
+      "DHLink tracking for DHgate orders: which number to use, Chinese tracker labels in English, quiet first scans, and last-mile handoff to USPS, Royal Mail, or UniUni.",
+    date: "2026-12-22",
+    image: "/images/blog-dhlink-tracking.webp",
+    related: [
+      "dhgate-last-mile-tracking-number",
+      "dhgate-yanwen-yunexpress-tracking",
+      "dhgate-tracking-shows-no-updates-yet",
+    ],
+  },
+  {
+    slug: "dhgate-invalid-tracking-number",
+    title: "Invalid or Fake DHgate Tracking Number: How to Check & Dispute",
+    metaTitle: "Invalid or Fake DHgate Tracking Number? Check & Dispute (2026)",
+    description:
+      "DHgate tracking number invalid, fake, or missing after shipped? Test the code, spot wrong-city scans, and use DHgate’s Invalid tracking number dispute.",
+    date: "2026-12-22",
+    image: "/images/blog-dhgate-invalid-tracking-number.webp",
+    related: [
+      "where-to-find-dhgate-tracking-number",
+      "dhgate-tracking-shows-no-updates-yet",
+      "dhgate-dispute-when-tracking-stuck",
+    ],
+  },
+  {
+    slug: "dhgate-last-mile-tracking-number",
+    title: "DHgate Last-Mile Tracking: When the Tracking Number Changes",
+    metaTitle: "DHgate Last-Mile Tracking & Second Tracking Number (2026)",
+    description:
+      "DHgate tracking number changed after customs? Learn how last-mile handoff works, which USPS, Royal Mail, or UniUni number to track, and what to do if local tracking is blank.",
+    date: "2026-12-22",
+    image: "/images/blog-dhgate-last-mile-tracking-number.webp",
+    related: [
+      "dhlink-tracking",
+      "dhgate-tracking-statuses-explained",
+      "dhgate-delivered-but-not-received",
+    ],
+  },
+  {
     slug: "dhgate-stuck-in-customs",
     title: "DHgate Package Stuck in Customs? What It Means & What To Do",
     metaTitle: "DHgate Stuck in Customs? Hold, Seizure & What To Do (2026)",
@@ -50,6 +92,11 @@ export const ARTICLES = [
       "DHgate package stuck in customs? Learn what customs holds mean, how long to wait, duty notices vs phishing, and when to contact the seller or dispute.",
     date: "2026-08-11",
     image: "/images/blog-dhgate-stuck-in-customs.webp",
+    related: [
+      "dhgate-tracking-statuses-explained",
+      "dhgate-dispute-when-tracking-stuck",
+      "dhgate-last-mile-tracking-number",
+    ],
   },
   {
     slug: "where-to-find-dhgate-tracking-number",
@@ -57,8 +104,13 @@ export const ARTICLES = [
     metaTitle: "Where to Find DHgate Tracking Number in My Orders (2026)",
     description:
       "Where is your DHgate tracking number? Find it in My Orders on web and app, fix missing numbers after shipped, and track it in one place.",
-    date: "2026-08-10",
+    date: "2026-12-22",
     image: "/images/blog-where-to-find-dhgate-tracking-number.webp",
+    related: [
+      "how-to-track-your-dhgate-order-in-2026",
+      "dhlink-tracking",
+      "dhgate-invalid-tracking-number",
+    ],
   },
   {
     slug: "dhgate-dispute-when-tracking-stuck",
@@ -66,8 +118,13 @@ export const ARTICLES = [
     metaTitle: "DHgate Tracking Stuck? When to Open a Dispute (2026)",
     description:
       "DHgate tracking stuck or not updating? Learn when to wait, when to open a dispute, what evidence to attach, and how to protect buyer refunds.",
-    date: "2026-08-09",
+    date: "2026-12-22",
     image: "/images/blog-dhgate-dispute-when-tracking-stuck.webp",
+    related: [
+      "dhgate-invalid-tracking-number",
+      "dhgate-tracking-shows-no-updates-yet",
+      "dhgate-delivered-but-not-received",
+    ],
   },
   {
     slug: "dhgate-yanwen-yunexpress-tracking",
@@ -77,6 +134,11 @@ export const ARTICLES = [
       "DHgate order shows Yanwen or YunExpress? Learn how partner-carrier tracking works, why updates go quiet, and how to follow last-mile handoffs.",
     date: "2026-08-08",
     image: "/images/blog-dhgate-yanwen-yunexpress-tracking.webp",
+    related: [
+      "dhlink-tracking",
+      "dhgate-shipping-methods-guide",
+      "dhgate-last-mile-tracking-number",
+    ],
   },
   {
     slug: "how-long-does-dhgate-take",
@@ -86,6 +148,11 @@ export const ARTICLES = [
       "How long does DHgate take to deliver? See realistic delivery times by country and service — express, standard, and economy — plus what causes delays.",
     date: "2026-07-27",
     image: "/images/blog-how-long-does-dhgate-take.webp",
+    related: [
+      "dhgate-shipping-methods-guide",
+      "dhgate-stuck-in-customs",
+      "dhgate-tracking-shows-no-updates-yet",
+    ],
   },
   {
     slug: "dhgate-tracking-statuses-explained",
@@ -95,6 +162,11 @@ export const ARTICLES = [
       "Decode DHgate tracking statuses: customs, arrived at destination, out for delivery, exceptions, and what to do at each stage of your shipment.",
     date: "2026-07-26",
     image: "/images/blog-dhgate-tracking-statuses-explained.webp",
+    related: [
+      "dhgate-last-mile-tracking-number",
+      "dhgate-stuck-in-customs",
+      "dhgate-delivered-but-not-received",
+    ],
   },
   {
     slug: "dhgate-delivered-but-not-received",
@@ -102,37 +174,69 @@ export const ARTICLES = [
     metaTitle: "DHgate Delivered But Not Received? What to Do (2026)",
     description:
       "DHgate tracking says delivered but you got nothing? Check alternate locations, spot fake scans, contact the last-mile carrier, and open a dispute in time.",
-    date: "2026-07-25",
+    date: "2026-12-22",
     image: "/images/blog-dhgate-delivered-but-not-received.webp",
+    related: [
+      "dhgate-invalid-tracking-number",
+      "dhgate-last-mile-tracking-number",
+      "dhgate-dispute-when-tracking-stuck",
+    ],
   },
   {
     slug: "dhgate-tracking-shows-no-updates-yet",
-    title: 'DHgate Tracking Shows "No Updates Yet"?',
-    metaTitle: 'DHgate Tracking Shows "No Updates Yet"? Causes & Fixes',
+    title: 'DHgate Tracking Shows "No Updates Yet"? Causes, Wait Times & Fixes',
+    metaTitle: 'DHgate Tracking Not Updating? Causes, Wait Times & Fixes (2026)',
     description:
-      "DHgate tracking shows no updates yet? Learn why it happens, how long to wait, and proven ways to track your shipment correctly.",
-    date: "2026-04-15",
+      "DHgate tracking shows no updates yet? Learn why scans stall, how long to wait, and when to message the seller or open an Invalid tracking number dispute.",
+    date: "2026-12-22",
     image: "/images/blog-dhgate-tracking-shows-no-updates-yet.webp",
+    related: [
+      "dhgate-invalid-tracking-number",
+      "dhlink-tracking",
+      "dhgate-dispute-when-tracking-stuck",
+    ],
   },
   {
     slug: "how-to-track-your-dhgate-order-in-2026",
-    title: "How to Track Your DHgate Shipment in 2026? A Complete Guide",
-    metaTitle: "How to Track Your DHgate Shipment in 2026? A Complete Guide",
+    title: "How to Track a DHgate Order in 2026",
+    metaTitle: "How to Track a DHgate Order in 2026: Number, App & Delays",
     description:
-      "Track your DHgate order in 2026 with our step-by-step guide. Learn how to check status, delivery time, and fixes for delays.",
-    date: "2026-03-20",
+      "How to track a DHgate order in 2026: find the real tracking number, follow it after shipping, and know when a blank first scan is still normal.",
+    date: "2026-12-22",
     image: "/images/blog-how-to-track-your-dhgate-order-in-2026.webp",
+    related: [
+      "where-to-find-dhgate-tracking-number",
+      "dhlink-tracking",
+      "dhgate-tracking-shows-no-updates-yet",
+    ],
   },
   {
     slug: "dhgate-shipping-methods-guide",
-    title: "DHgate Shipping Methods Guide | Express, Economy & International Options",
-    metaTitle: "DHgate Shipping Methods Guide | A Detailed Comparison",
+    title: "DHgate Shipping Methods Guide: DHLink, Seller Defined & Express",
+    metaTitle: "DHgate Shipping Methods: DHLink, Seller Defined & Express (2026)",
     description:
-      "Compare DHgate shipping methods and related international options with average delivery times, tracking quality, and when to choose each method.",
-    date: "2025-12-01",
+      "Compare DHgate shipping methods buyers actually see: DHLink, Seller Defined, ePacket, Yanwen, YunExpress, and express couriers, plus the tracking quality of each.",
+    date: "2026-12-22",
     image: "/images/blog-dhgate-shipping-methods-guide.webp",
+    related: [
+      "dhlink-tracking",
+      "how-long-does-dhgate-take",
+      "dhgate-yanwen-yunexpress-tracking",
+    ],
   },
 ] as const;
+
+export function relatedArticles(slug: string, limit = 3) {
+  const current = ARTICLES.find((article) => article.slug === slug);
+  const preferred = (current?.related ?? [])
+    .map((relatedSlug) => ARTICLES.find((article) => article.slug === relatedSlug))
+    .filter((article): article is (typeof ARTICLES)[number] => Boolean(article));
+  if (preferred.length >= limit) return preferred.slice(0, limit);
+  const extras = ARTICLES.filter(
+    (article) => article.slug !== slug && !preferred.some((item) => item.slug === article.slug),
+  );
+  return [...preferred, ...extras].slice(0, limit);
+}
 
 export const HOME_FAQS = [
   {

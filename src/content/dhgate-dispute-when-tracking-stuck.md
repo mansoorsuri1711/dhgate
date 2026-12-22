@@ -47,7 +47,7 @@ Open a dispute (or escalate strongly) when any of these are true:
 
 1. **Estimated delivery passed** and there is no destination-country progress  
 2. **Buyer protection is about to expire**  
-3. Tracking is invalid, belongs to another city/country, or never activates  
+3. Tracking is invalid, belongs to another city/country, or never activates — see [invalid or fake tracking numbers](/blog/dhgate-invalid-tracking-number)  
 4. Customs shows **seized / returned** and you did not receive the goods  
 5. Status says **delivered** but you checked all alternate locations and still have nothing  
 6. Seller stops responding while the clock runs out  

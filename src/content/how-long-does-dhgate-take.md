@@ -34,7 +34,7 @@ If your seller promised a shorter window than these ranges, use the **seller’s
 
 ## Delivery Time by DHgate Service Type
 
-### 1. DHgate / Premium-style routes
+### 1. Express / courier-style routes
 
 Faster air routing and stronger scan density. Many major markets land in roughly **7–15 days**, with some express products closer to **3–10 days**.
 
@@ -48,9 +48,9 @@ The most common “balanced” option. Ship24-style estimates for some lanes sho
 **Expect:** Full milestone tracking with occasional quiet periods in air transit.  
 **Watch for:** Customs and last-mile handoff gaps.
 
-### 3. Economy / Saver / Free Shipping
+### 3. Economy / Seller Defined / Free Shipping
 
-Consolidated networks keep costs low. Many US/EU economy shipments take **15–35 days**; free-shipping Cainiao-style or postal economy lanes can run **30–60 days** (sometimes longer).
+Consolidated networks keep costs low. Many US/EU economy shipments take **15–35 days**; Seller Defined, free-shipping, or postal economy lanes can run **30–60 days** (sometimes longer).
 
 **Expect:** Sparse scans — sometimes only origin + destination events.  
 **Watch for:** Long “in transit” silence is normal, not automatically a lost package.

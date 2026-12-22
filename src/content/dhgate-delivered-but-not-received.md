@@ -64,7 +64,7 @@ Some international timelines update in batches. A shipment can show Delivered wh
 
 ### 6. Fake or Reused Tracking Number
 
-A small number of dishonest sellers reuse tracking numbers or generate labels that eventually show “Delivered” to a different city or country. Reddit and marketplace threads often call this a “DHgate tracking scam,” even though DHgate itself is a real logistics company that can be abused by bad sellers.
+A small number of dishonest sellers reuse tracking numbers or generate labels that eventually show “Delivered” to a different city or country. Reddit and marketplace threads often call this a “DHgate tracking scam.” DHgate is the marketplace; the seller and the carrier created the logistics record, and a bad number can still abuse that system.
 
 **Warning signs:**
 
@@ -141,7 +141,8 @@ Treat the shipment as missing and push for a refund or reshipment if:
 If your status is stuck earlier in the journey, these guides may help more:
 
 - [DHgate tracking shows no updates yet](/blog/dhgate-tracking-shows-no-updates-yet)
-- [DHgate tracking shows no updates yet](/blog/dhgate-tracking-shows-no-updates-yet)
+- [Invalid or fake DHgate tracking number](/blog/dhgate-invalid-tracking-number)
+- [Last-mile tracking and second tracking numbers](/blog/dhgate-last-mile-tracking-number)
 - [How to track your DHgate shipment](/blog/how-to-track-your-dhgate-order-in-2026)
 
 ## FAQs

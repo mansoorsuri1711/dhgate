@@ -1,149 +1,132 @@
-# DHgate Tracking Shows “No Updates Yet”? Causes, Meaning & Proven Fixes
+# DHgate Tracking Shows “No Updates Yet”? Causes, Wait Times & Fixes
 
-Ordering products online that ship with **DHgate** is extremely common thanks to competitive rates and worldwide coverage. However, many buyers get worried when they try to track their order and see the message **“No tracking updates yet.”** If you’re facing the same issue, don’t panic — this is very common, especially for new shipments.
+A blank or frozen timeline is one of the most common DHgate tracking problems. The order says shipped, you paste the number, and the page still shows **no updates yet**, **not found**, or a single “info received” line.
 
-In this guide, we’ll explain **what “no tracking updates yet” means**, why it happens, how long you should wait, and what steps you can take to track your DHgate package successfully.
+In most cases the parcel is not lost. The label exists, but the carrier has not posted a public scan, or the parcel is between countries. This guide explains **why DHgate tracking is not updating**, how long to wait, and when to message the seller or open a dispute.
 
-## What Does “No Tracking Updates Yet” Mean?
+## What “no updates yet” usually means
 
-When you track your order on [**DHgate Tracking**](/) or any other tracking site like **Cainiao** and see _no updates_, it usually means **the shipping process has not fully started yet**. Your order exists in the system, but it hasn’t been scanned by the courier.
+The tracking number is in the system, but a carrier has not published a movement event. That happens when:
 
-This message does **not** mean your order is lost or canceled.
+- The seller created a label before handing the parcel over
+- The parcel is on the way to a DHLink or partner warehouse in China
+- The first origin scan has not been uploaded
+- You pasted the DHgate **order number** instead of the tracking number
 
-## Order ID vs Tracking Number (Very Important)
+This status does **not** by itself mean the order was cancelled.
 
-One of the biggest reasons people see no tracking updates is confusion between:
+## Order number vs tracking number
 
-- **Order ID** (example: `3069366983694680`)
-- **Tracking Number** (example: `LP123456789CN`)
+DHgate order numbers are long numeric IDs. They work only inside your DHgate account.
 
-**Order ID cannot be tracked on Cainiao or courier websites.**
+Tracking numbers are issued by DHLink or a carrier. They often mix letters and digits. Postal numbers from China commonly end in **CN**. Yanwen numbers often start with **YT**. DHLink and partner lines use other alphanumeric patterns.
 
-Only the **tracking number** works for shipment tracking.
+If a tracker cannot find the code, copy it again from **My Orders → Order Details**. Full steps: [where to find your DHgate tracking number](/blog/where-to-find-dhgate-tracking-number).
 
-You can find the tracking number by:
+## Common reasons tracking has no updates
 
-1. Logging into your DHgate account
-2. Going to **My Orders**
-3. Clicking **View Details**
-4. Copying the tracking number once the seller ships the item
+### 1. The seller has not handed the parcel over
 
-## Common Reasons Why Tracking Has No Updates
+“Shipped” on DHgate can mean the seller created logistics information. Until a warehouse or courier scans the parcel, public tracking stays empty.
 
-### 1\. Seller Has Not Shipped the Order Yet
+### 2. DHLink or a partner line is still in the China warehouse stage
 
-After you place an order, sellers usually take **1–5 days** to prepare and ship it. Until the seller hands the package to the courier, tracking will show no information.
+Many DHgate orders move through **DHLink**, DHgate’s logistics platform. The seller can book the shipment, print a label, and send the parcel to a DHLink warehouse before the international leg starts. Quiet days at this stage are normal. See [DHLink tracking](/blog/dhlink-tracking).
 
-### 2\. Shipping Label Created but Not Scanned
+### 3. The first scan is delayed by the carrier
 
-Sometimes sellers generate a tracking number early, but the package hasn’t reached the courier facility. Tracking will update **only after the first physical scan**.
+DHgate’s help pages say tracking information may take **5, 7, or 10 business days** to appear, depending on the carrier. Economy and Seller Defined lines are often slower than express.
 
-### 3\. Economy or Standard Shipping Delay
+### 4. The parcel is on the international leg
 
-If you selected:
+After the parcel leaves China, scans can pause for several days, sometimes longer on economy routes. Aircraft and consolidated line-haul do not produce a scan at every hour of the journey.
 
-- Cainiao Economy
-- DHgate Standard Shipping
+### 5. Customs or a carrier handoff is in progress
 
-Tracking updates may appear **after several days**, not immediately.
+When the parcel reaches your country, the origin tracker may go quiet while customs or a local carrier takes over. A new last-mile number can appear at this point. See [last-mile tracking](/blog/dhgate-last-mile-tracking-number).
 
-### 4\. Tracking Activates After Leaving China
+### 6. The number is wrong, recycled, or not publicly trackable
 
-In many cases, tracking remains blank until the parcel:
+A typo, a missing character, or a number that belongs to another parcel will also look like “no updates.” If the history shows another city or country, treat it as a tracking problem, not a delay. Use [invalid or fake tracking numbers](/blog/dhgate-invalid-tracking-number).
 
-- Leaves the warehouse
-- Clears export customs
-- Reaches the destination country
+## How long should you wait?
 
-This can take **3–10 days**.
+Use the **estimated delivery date on the DHgate order** as the hard clock. As a practical tracking guide:
 
-### 5\. Recently Placed Order
+| Stage | Normal quiet period | When to act |
+| --- | --- | --- |
+| Label created, no first scan | 2–7 days | No scan after about 10 days, or past the ship-by date with no number |
+| Still in China / warehouse | Several days | No acceptance scan after a week |
+| International transit | 5–15 days with few or no scans | No movement well past the order estimate |
+| Customs | A few days, longer at peak season | Hold with a duty or document request, or silence plus an ending protection window |
+| Last-mile handoff | A few days while systems switch | Local carrier has no record after a week |
 
-If your order is **less than 48–72 hours old**, seeing “no tracking updates yet” is completely normal.
+DHgate’s official guidance is to confirm the number with the seller if tracking is still unavailable beyond about 10 days.
 
-## How Long Should You Wait for Tracking Updates?
+## How to track the parcel properly
 
-Here’s a general timeline:
+### Track from the DHgate order
 
-| Stage | Time |
-| --- | --- |
-| Order placed | Day 0 |
-| Seller processing | 1–5 days |
-| First tracking scan | 2–7 days |
-| International transit | 7–20 days |
-| Arrival in Pakistan | 15–30 days |
+1. Sign in and open **My Orders**.
+2. Open the shipped order.
+3. Copy the tracking number and shipping method.
+4. Compare the latest DHgate logistics line with the estimate.
 
-For economy shipping, tracking may update even later.
+### Track on DHgateTracking.org
 
-## How to Track Your DHgate Order Properly
+Paste the same number into [DHgateTracking.org](/). Multi-carrier tracking is useful when DHLink, a China line, and a local post each show a different slice of the trip.
 
-### Method 1: Track from DHgate (Best Method)
+### Track the named carrier
 
-1. Log in to your DHgate account
-2. Go to **My Orders**
-3. Select your order
-4. Click **Track Order**
+If the order names DHLink, Yanwen, YunExpress, USPS, Royal Mail, DHL, or another carrier, check that carrier too. After customs, the local carrier often has the newer scan.
 
-This shows the most accurate and updated status.
+## What to do if tracking still does not update
 
-### Method 2: Track via Cainiao
+1. Copy the number again from My Orders. Remove spaces.
+2. Confirm you are not using the order number.
+3. Wait through the carrier’s first-scan window if the order was shipped recently.
+4. Message the seller from the order. Ask for the carrier name, the handoff date, and confirmation that the number is correct.
+5. Screenshot the blank or frozen timeline.
+6. Watch the buyer-protection and estimated delivery dates.
+7. If the seller does not provide a working number, DHgate’s help pages tell buyers to open **Return & Refund** and choose **Invalid tracking number**.
 
-Once you have a **tracking number**:
+Do not confirm receipt to “be nice” while tracking is still empty. Confirmation can weaken a later not-received claim.
 
-1. Open `global.cainiao.com`
-2. Paste the tracking number
-3. Click **Track**
+## When silence is normal, and when it is not
 
-### Method 3: Use Third-Party Trackers
+**Usually normal**
 
-After the parcel leaves China, you can also use:
+- No scan for a few days after “shipped”
+- A week of quiet after “departed airport”
+- Origin tracking stops after “handed to local carrier”
 
-- 17Track
-- ParcelApp
-- AfterShip
+**Not normal**
 
-These are useful when the parcel enters **Pakistan Post or a local courier**.
+- No number at all after the seller’s ship-by date
+- A number that never activates after the 10-day window
+- Scans in a different country from your address
+- Protection ending while the parcel has never reached your country
 
-## What If Tracking Still Doesn’t Update After Many Days?
+For the dispute timing, read [when to open a DHgate dispute](/blog/dhgate-dispute-when-tracking-stuck).
 
-You should take action if:
+## FAQs
 
-- No tracking update after **7–10 days**
-- Seller status still shows **“Awaiting shipment”**
-- Delivery time is almost over
+### Is “no tracking updates yet” a scam?
 
-### What to Do:
+Usually no. Most cases are unscanned labels, warehouse time, or international transit. It becomes a seller problem when the number never activates or the history does not match your order.
 
-1. Message the seller politely
-2. Ask when the order will be shipped
-3. Keep an eye on **Buyer Protection time**
-4. Open a dispute **before protection ends** if needed
+### Should I use the order number if tracking is blank?
 
-DHgate protects buyers, so your money is safe.
+No. Use the order number only to find the purchase in My Orders. Trackers need the logistics number.
 
-## Is “No Tracking Updates Yet” a Scam?
+### Can DHLink tracking stay quiet at the start?
 
-**No**, in most cases it is **not a scam**.
+Yes. A DHLink parcel can show as shipped on DHgate while it is still moving to, or waiting in, a warehouse in China.
 
-It’s usually caused by shipping delays, unscanned parcels, or economy logistics.
+### When should I open a dispute?
 
-However, if:
+Open a dispute if the estimated delivery date has passed, protection is ending, or the seller cannot provide a valid tracking number. Choose the reason that matches the facts, including **Invalid tracking number** when the code never works.
 
-- Seller is unresponsive
-- Tracking never appears
-- Protection time is expiring
+## Final thoughts
 
-You should open a dispute to stay safe.
-
-## Final Thoughts
-
-Seeing **“no tracking updates yet”** on DHgate is **very common**, especially for new orders and economy shipping. In most cases, tracking updates appear automatically after a few days once the parcel is scanned by the courier.
-
-### Key Takeaways:
-
-- Order ID ≠ Tracking Number
-- Wait at least **3–7 days**
-- Always track from DHgate first
-- Don’t worry unless buyer protection is ending
-
-If you’re patient and follow the correct tracking steps, your order will usually arrive without issues.
+**DHgate tracking not updating** is often a timing or handoff issue. Copy the real tracking number, allow the official first-scan window, follow the parcel on [DHgateTracking.org](/), and escalate with dates and screenshots if the number stays dead or the delivery estimate passes.
